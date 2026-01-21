@@ -1,0 +1,36 @@
+body{
+    background-color: burlywood;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h2{
+    color: darkslategray;
+    text-align: center;
+}
+#myform{
+    background-color: darkorange;
+    width: 300px;
+    border: 1px solid maroon;
+    margin: 20px auto;
+    padding: 20px;
+}
+input,textarea{
+    width: 100%;
+    border: 1px solid paleturquoise;
+    border-radius: 5px;
+}
+label{
+    font-weight: bold;
+    
+}
+#mybtn{
+    background-color: goldenrod;
+    width: 100%;
+    border: grey;
+    color: red;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+#mybtn:hover{
+    background-color: plum;
+}
